@@ -1,22 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <uses-permission android:name="android.permission.INTERNET"/>
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-    <uses-permission android:name="android.permission.VIBRATE"/>
-    <uses-permission android:name="android.permission.CAMERA"/>
-    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
-    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
-    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
-    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
-    <uses-permission android:name="android.permission.WAKE_LOCK"/>
-    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
-    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
-    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
-    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
-    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
-    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.VIBRATE" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.CAMERA" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" tools:ignore="ProtectedPermissions,QueryAllPackagesPermission"/>
     <uses-feature android:name="android.hardware.camera" android:required="false"/>
     <application android:label="ANSHIFY CAMERA" android:icon="@mipmap/ic_launcher"
         android:theme="@style/AppTheme" android:hardwareAccelerated="true"

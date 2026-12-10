@@ -340,5 +340,5 @@ public class MainActivity extends Activity {
     }
 
     @Override protected void onPause() { super.onPause(); w.onPause(); }
-    @Override protected void onResume() { super.onResume(); w.onResume(); }
+    @Override protected void onResume() { super.onResume(); w.onResume();  }
 }
